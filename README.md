@@ -1,44 +1,49 @@
-# DS 3001 Semester Project
+# Predicting Census Tract Disability Rates from Socioeconomic Indicators
 
-Fork this repository once for your team and use the fork as the single record of your semester project.
+DS 3001 Semester Project, Group 9
 
 ## Project information
 
-- **Project title:** [Replace with your project title]
-- **Team members:** [Replace with names]
-- **Repository URL:** [Replace with the URL of your team's fork]
+- **Project title:** Predicting Census Tract Disability Rates from Socioeconomic Indicators
+- **Team members:** [Names]
+- **Repository URL:** [URL of your fork]
+
+## Overview
+
+We predict the share of residents with a disability in each U.S. census tract from socioeconomic indicators in the 2019–2023 American Community Survey (ACS) 5-year estimates. We compare OLS, Ridge, and Random Forest models. Each model is fit with the five core predictors and with all nine, and evaluated on held-out counties.
 
 ## Repository structure
 
-```text
-.
-├── README.md
-├── notebook.ipynb
-├── final_report.docx
-└── data/
-    └── README.md
-```
+All files are in the main folder.
 
-- `notebook.ipynb` is the primary notebook. It runs from beginning to end
-  and reproduce the results reported in `final_report.docx`.
-- `final_report.docx` is the required report template. Complete it without
-  changing the filename.
-- `data/` contains the data needed to reproduce the analysis or instructions
-  for obtaining data that cannot be included in the repository.
+| File | Description |
+|---|---|
+| `README.md` | This file |
+| `notebook.ipynb` | Full analysis: data cleaning, EDA, modeling, evaluation, and figures. It runs from top to bottom and reproduces every result in the report. |
+| `final_report.docx` | Final report |
+| `[data file name(s)].csv` | ACS tract-level data used by the notebook (see Data below) |
 
-## Getting started
+## Data
 
-1. Fork this repository and clone your team's fork.
-2. Replace the project-information placeholders above and in `notebook.ipynb`.
-3. Add your data or complete access instructions in `data/README.md`.
-4. Develop the complete analysis in `notebook.ipynb` using regular,
-   descriptive Git commits.
-5. Complete `final_report.docx` from the included template and keep it in the
-   repository.
+Source: U.S. Census Bureau, ACS 5-year estimates (2019–2023), census tract level, from [data.census.gov](https://data.census.gov).
 
-## Before submission
+Tables used:
+- S1810: Disability characteristics (target)
+- S0101: Age and sex
+- S1701: Poverty status
+- S1501: Educational attainment
+- S2301: Employment status
+- S2701: Health insurance coverage
+- S1901: Income
+- DP05: Demographic and housing estimates (race/ethnicity)
 
-- Restart the notebook kernel and run every cell from beginning to end.
-- Confirm that the report links to the repository, `notebook.ipynb`, and the
-  data or stable data-access instructions.
-- Confirm that all required project files are committed and pushed.
+To download them again: on data.census.gov, search for each table ID, set Geography to "All Census Tracts within United States", choose the 2023 ACS 5-Year Estimates, and download the CSV. Save the `-Data.csv` files in the same folder as the notebook. The notebook merges them on `GEO_ID`.
+
+## How to run
+
+1. Clone the repository.
+2. Install the requirements: `pip install pandas numpy scikit-learn matplotlib seaborn statsmodels`
+3. Open `notebook.ipynb`, choose **Restart Kernel and Run All**.
+
+Random Forest tuning takes a few minutes. Every random step uses `RANDOM_STATE = 42`, so the results are reproducible.
+
