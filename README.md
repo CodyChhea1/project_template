@@ -13,9 +13,13 @@ DS 3001 Semester Project, Group 9
 We predict the share of residents with a disability in each U.S. census tract from socioeconomic indicators in the 2019–2023 American Community Survey (ACS) 5-year estimates. We compare OLS, Ridge, and Random Forest models. Each model is fit with the five core predictors and with all nine, and evaluated on held-out counties.
 
 ## Repository structure
-
-All files are in the main folder.
-
+.
+├── README.md
+├── notebook.ipynb
+├── final_report.docx
+└── data/
+    └── README.md
+    
 | File | Description |
 |---|---|
 | `README.md` | This file |
