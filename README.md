@@ -20,7 +20,7 @@ All files are in the main folder.
 |---|---|
 | `README.md` | This file |
 | `notebook.ipynb` | Full analysis: data cleaning, EDA, modeling, evaluation, and figures. It runs from top to bottom and reproduces every result in the report. |
-| `Report.docx` | Final report |
+| `final_report.docx` | Final report |
 | `data` | ACS tract-level data used by the notebook (see Data below) |
 
 ## Data
