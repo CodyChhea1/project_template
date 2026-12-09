@@ -5,8 +5,8 @@ DS 3001 Semester Project, Group 9
 ## Project information
 
 - **Project title:** Predicting Census Tract Disability Rates from Socioeconomic Indicators
-- **Team members:** [Names]
-- **Repository URL:** [URL of your fork]
+- **Team members:** Ayesha Habib, Cody Chhea, Leyton Allen, Roshan Mahesh 
+- **Repository URL:** https://github.com/CodyChhea1/project_template.git
 
 ## Overview
 
@@ -20,7 +20,7 @@ All files are in the main folder.
 |---|---|
 | `README.md` | This file |
 | `notebook.ipynb` | Full analysis: data cleaning, EDA, modeling, evaluation, and figures. It runs from top to bottom and reproduces every result in the report. |
-| `final_report.docx` | Final report |
+| `Report.docx` | Final report |
 | `data` | ACS tract-level data used by the notebook (see Data below) |
 
 ## Data
@@ -38,3 +38,5 @@ Tables used:
 - DP05: Demographic and housing estimates (race/ethnicity)
 
 ## How to run
+- The notebook.ipynb file should show all the outputs 
+- If that doesn't work, this Google colab link should work, https://colab.research.google.com/drive/1URfA-m6hbFoFRVGZe6NQ1BQe0387PRJr. The first cell downloads the datasets for the user, so you don't have to download any datasets before opening. 
